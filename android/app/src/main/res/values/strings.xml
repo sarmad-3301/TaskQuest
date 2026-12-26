@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TaskQuest</string>
+    <string name="title_activity_main">TaskQuest</string>
+    <string name="package_name">com.taskquest.app</string>
+    <string name="custom_url_scheme">com.taskquest.app</string>
+</resources>
